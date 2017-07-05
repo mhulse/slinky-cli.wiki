@@ -21,8 +21,6 @@
 
 /Applications/Adobe Illustrator CC 2017/Support Files/Resources/en_US/:
 - Arrowheads.ai
-
-/Applications/Adobe Illustrator CC 2017/Support Files/Resources/en_US/:
 - Bevels.ai
 ```
 
