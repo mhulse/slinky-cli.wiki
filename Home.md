@@ -1,1 +1,1 @@
-[[Configs for Adobe Applications]]
+## [[Configs for Adobe Applications]]
