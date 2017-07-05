@@ -1,4 +1,4 @@
-## Adobe Illustrator CC 2017, v21
+### Adobe Illustrator CC 2017, v21
 
 ```yaml
 ~/Library/Application Support/Adobe/Adobe Illustrator 21/en_US/:
@@ -24,7 +24,7 @@
 - Bevels.ai
 ```
 
-Adobe Photoshop CC 2017, v18
+### Adobe Photoshop CC 2017, v18
 
 ```yaml
 ~/Library/Application Support/Adobe/Adobe Photoshop CC 2017/Presets:
