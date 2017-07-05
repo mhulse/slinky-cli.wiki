@@ -42,4 +42,4 @@ Adobe Photoshop CC 2017, v18
 - Plug-ins
 ```
 
-••Note:** There’s several files in `~/Library/Preferences/Adobe Photoshop CC 2017 Settings/` that could be copied/backed as well.
+**Note:** There’s several files in `~/Library/Preferences/Adobe Photoshop CC 2017 Settings/` that could be copied/backed as well.
